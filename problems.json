@@ -1,0 +1,2452 @@
+[
+ {
+  "path": "fixtures/bad.gleam",
+  "line": 1,
+  "severity": "error",
+  "rule": "parse",
+  "message": "could not parse: unexpected token \"let\""
+ },
+ {
+  "path": "fixtures/cli/broken.gleam",
+  "line": 1,
+  "severity": "error",
+  "rule": "parse",
+  "message": "could not parse: unexpected token \"{\""
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 82,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "error_path has 7 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 92,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "to_dream_error has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 104,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "no_nested_case has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 119,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "no_error_discard has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 133,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "no_error_reason_discard has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 148,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "no_module_prefix has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 160,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "run_rules has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 160,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "run_rules has 7 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 171,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "convert_byte_to_position has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 179,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_no_error_discard has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 186,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_no_error_reason_discard has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 193,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_no_module_prefix has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 209,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "module_prefix_finding has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 209,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "module_prefix_finding has 14 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 224,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "should_flag_module_prefix has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 224,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "should_flag_module_prefix has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 247,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "nested_case_finding has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 254,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "nil_body_finding has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 265,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "reason_discard_finding has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 278,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "offenses_for_rule has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 282,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "findings_to_offenses has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 282,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "findings_to_offenses has 14 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 297,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "offense_from_finding has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 297,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_from_finding has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 307,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_position_in_lines has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 307,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_position_in_lines has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 319,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "position_in_first_line has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 319,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "position_in_first_line has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 336,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "count_graphemes_in_line_prefix has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 348,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "default_rules has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 370,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "lint_file_with has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 370,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "lint_file_with has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 382,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "lint_file_at has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 382,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "lint_file_at has 19 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 410,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "apply_suppressions has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 410,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "apply_suppressions has 27 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 442,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "scan_rule_names has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 452,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "offense_is_suppressed has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 452,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_is_suppressed has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 465,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "offense_matches_suppression has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 465,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_matches_suppression has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 474,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "span_starts_on_line has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 479,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "stale_suppression_offense has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 496,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "suppression_problem_offense has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 510,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "format_offense_report has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 510,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "format_offense_report has 18 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 529,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "format_offense has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 529,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "format_offense has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 546,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "module_name_from_path has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 553,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "module_kind_from_path has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 560,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "read_file has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 570,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "parse_file has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards.gleam",
+  "line": 570,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_file has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/discard_probe.gleam",
+  "line": 5,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "default_on_failure has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/discard_probe.gleam",
+  "line": 5,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "default_on_failure has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/discard_probe.gleam",
+  "line": 7,
+  "severity": "error",
+  "rule": "Lint.NoErrorReasonDiscard",
+  "message": "Error payload discarded while recovering: bind the reason, pass it up, or match Error(Nil) when there is none"
+ },
+ {
+  "path": "src/dream_standards/internal/byte.gleam",
+  "line": 13,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "slice_utf8 has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 70,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "known_rules has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 80,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "default has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 92,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 103,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_top_level has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 112,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_standards_table has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 123,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_standards has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 143,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "reject_inherit_from has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 152,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_settings has 29 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 184,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "parse_sub_settings has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 184,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_sub_settings has 25 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 210,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "split_settings has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 222,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "parse_setting has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 222,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_setting has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 233,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "validate_setting_name has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 240,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "validate_rule_name has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 247,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "validate_department_name has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 254,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_setting_keys has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 265,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "check_setting_value has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 265,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_setting_value has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 277,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "optional_severity has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 287,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_severity has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 296,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "optional_string_list has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 296,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "optional_string_list has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 307,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "optional_bool has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 307,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "optional_bool has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 318,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "string_items has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 318,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "string_items has 14 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 335,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "describe has 25 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 363,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "severity_for has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 363,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "severity_for has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 374,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "department_severity has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 374,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "department_severity has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 385,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "department_of has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 402,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "root_candidates has 7 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 406,
+  "severity": "error",
+  "rule": "Lint.NoErrorReasonDiscard",
+  "message": "Error payload discarded while recovering: bind the reason, pass it up, or match Error(Nil) when there is none"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 413,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "scan_for_root has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 413,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "scan_for_root has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 423,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "scan_step has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 423,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "scan_step has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 445,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "ancestor_directories has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 452,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "relative_ancestors has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 466,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "relative_parent_ancestors has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 476,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "absolute_ancestors has 14 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 491,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "absolute_parent_ancestors has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 504,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "load has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 513,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "read_config has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 524,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "discover has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 540,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "check_same_package has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 540,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_same_package has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 553,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "check_same_root has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 553,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "check_same_root has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 567,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "resolve_paths has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 567,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "resolve_paths has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 578,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "configured_or_root has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 578,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "configured_or_root has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 585,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "describe_parse_error has 7 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 601,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "setting_exclude has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 601,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "setting_exclude has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 608,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "department_exclude has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/config.gleam",
+  "line": 608,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "department_exclude has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 20,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "matches has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 26,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "match_with_memo has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 26,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "match_with_memo has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 42,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "attempt has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 42,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "attempt has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 53,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "dispatch has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 53,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "dispatch has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 68,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "literal has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 68,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "literal has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 82,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "continue_literal has 6 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 82,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "continue_literal has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 104,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "double_star has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 104,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "double_star has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 118,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "consume_step has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 118,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "consume_step has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 130,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "continue_consuming has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 130,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "continue_consuming has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 152,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "segment_matches has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 152,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "segment_matches has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 162,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "anchored has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 162,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "anchored has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 171,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "collect_middles has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 171,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "collect_middles has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 186,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "anchored_ends has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 186,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "anchored_ends has 17 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 207,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "region_between has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 207,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "region_between has 17 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 227,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "parts_in_order has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 227,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parts_in_order has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 234,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "split_and_continue has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/glob.gleam",
+  "line": 234,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "split_and_continue has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 36,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "scan has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 36,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "scan has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 54,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "comment_directives has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 64,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "directive_to_scan has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 64,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "directive_to_scan has 22 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 87,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "record_directive has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 87,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "record_directive has 20 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 108,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "add_suppression has 5 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 108,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "add_suppression has 30 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 139,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "add_problem has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 139,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "add_problem has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 149,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "split_reason has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/nolint.gleam",
+  "line": 162,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "line_at_byte has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 19,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_nested_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 32,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_function_case_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 32,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_function_case_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 58,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_constant_case_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 58,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_constant_case_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 78,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_statement_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 78,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_statement_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 85,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_statement_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 85,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_statement_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 101,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_statement_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 101,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_statement_case_span has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 117,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_expression_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 117,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_expression_case_spans has 76 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 194,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_expression_list_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 194,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_expression_list_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 201,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_expression_list_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 201,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_expression_list_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 217,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_optional_expression_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 217,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_optional_expression_case_spans has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 231,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_clause_case_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 231,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_clause_case_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 245,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_clause_case_span has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 254,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_field_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 254,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_field_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 261,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_field_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 261,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_field_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 277,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_field_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 277,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_field_case_span has 12 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 290,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_record_update_field_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 290,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_record_update_field_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 297,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_record_update_field_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 297,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_record_update_field_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 313,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_record_update_field_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 313,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_record_update_field_case_span has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 323,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_segment_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 323,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_segment_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 330,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_segment_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 330,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_segment_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 346,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_segment_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 346,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_segment_case_span has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 357,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_option_case_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 357,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_option_case_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 364,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_option_case_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 364,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_option_case_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 380,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_option_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 380,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_option_case_span has 28 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 426,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_unbound_error_payload_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 439,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_function_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 439,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_function_error_payload_spans_loop has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 462,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_constant_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 462,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_constant_error_payload_spans_loop has 16 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 485,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_statement_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 485,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_statement_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 499,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_statement_error_payload_span has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 513,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_expression_error_payload_spans has 64 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 584,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_expression_error_payload_spans_list_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 584,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_expression_error_payload_spans_list_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 598,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_optional_expression_error_payload_spans has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 613,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_field_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 613,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_field_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 627,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_field_error_payload_span has 10 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 644,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_record_update_field_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 644,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_record_update_field_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 658,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_record_update_field_error_payload_span has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 673,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_segment_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 673,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_segment_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 687,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_segment_error_payload_span has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 703,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_bit_string_option_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 703,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_option_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 717,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_bit_string_option_error_payload_span has 24 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 748,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_clause_error_payload_spans_loop has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 748,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_clause_error_payload_spans_loop has 13 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 762,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_clause_error_payload_span has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 772,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_alternative_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 772,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_alternative_error_payload_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 779,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_alternative_error_payload_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 779,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_alternative_error_payload_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 795,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_patterns_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 795,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_patterns_error_payload_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 802,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_patterns_error_payload_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 802,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_patterns_error_payload_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 818,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 818,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_error_payload_spans has 30 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 849,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_field_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 849,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_field_error_payload_spans has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 856,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_field_error_payload_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 856,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_field_error_payload_spans_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 872,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_field_error_payload_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 872,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_field_error_payload_span has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 884,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_error_payload_spans_list has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 884,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_error_payload_spans_list has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 891,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_error_payload_spans_list_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 891,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_error_payload_spans_list_loop has 15 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 907,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_optional_pattern_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 907,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_optional_pattern_error_payload_spans has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 917,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_bit_string_segment_error_payload_spans has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 917,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_bit_string_segment_error_payload_spans has 8 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 926,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "find_pattern_bit_string_segment_error_payload_spans_loop has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 926,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "find_pattern_bit_string_segment_error_payload_spans_loop has 17 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 946,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "is_unbound_error_payload has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 946,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "is_unbound_error_payload has 9 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 956,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "is_discard_payload has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 963,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "pattern_is_discard has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 970,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "pattern_from_field has 7 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 979,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "own_case_span has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 979,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "own_case_span has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 988,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "own_error_payload_span has 4 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 988,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "own_error_payload_span has 11 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 1003,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "classify_error_discard has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 1003,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "classify_error_discard has 6 lines, the most is 5"
+ },
+ {
+  "path": "src/dream_standards/internal/walker.gleam",
+  "line": 1011,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "nil_body has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/cli_test.gleam",
+  "line": 16,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 579 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/config_fs_test.gleam",
+  "line": 13,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 195 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/config_test.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 393 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/corpus_test.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 69 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/engine_test.gleam",
+  "line": 17,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 158 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/glob_test.gleam",
+  "line": 9,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 251 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/no_error_discard_test.gleam",
+  "line": 19,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 359 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/no_module_prefix_test.gleam",
+  "line": 15,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 160 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/no_nested_case_test.gleam",
+  "line": 20,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 217 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/nolint_test.gleam",
+  "line": 15,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 387 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards/position_test.gleam",
+  "line": 9,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "tests has 173 lines, the most is 5"
+ },
+ {
+  "path": "test/dream_standards_test.gleam",
+  "line": 22,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "main has 29 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 31,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "examples has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 38,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "row_to_example has 16 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 55,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "string_field has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 55,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "string_field has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 70,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "example_for has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 70,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "example_for has 7 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 80,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "line_range has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 80,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "line_range has 11 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 92,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "kind_of has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 101,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offenses_in_range has 23 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 128,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "phase1_failures has 13 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 151,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "row_is_complete has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/corpus.gleam",
+  "line": 151,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "row_is_complete has 23 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/golden.gleam",
+  "line": 148,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "config_package_walk has 13 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/golden.gleam",
+  "line": 229,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "locked_manifest has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/kitchen_sink.gleam",
+  "line": 7,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "nested_case_lines has 85 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/kitchen_sink.gleam",
+  "line": 93,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "discard_lines has 93 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "ensure has 7 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 27,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "write has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 59,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "package has 8 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 70,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "unreadable_config_package has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 81,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "config_package has 55 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 140,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "warn_package has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 140,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "warn_package has 21 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 164,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "bad_config_package has 7 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 175,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "double_locked has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 194,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "notdir has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 218,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "locked_tree has 36 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 265,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "pkgmix has 21 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 288,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "clear_pkgmix has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 297,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "cycle has 19 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 325,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "expand_target has 14 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/packages.gleam",
+  "line": 341,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "clear_expand_target has 8 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/rules.gleam",
+  "line": 11,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "always_offending_rule has 14 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/rules.gleam",
+  "line": 28,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "host_no_todo_rule has 17 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/snapshots.gleam",
+  "line": 20,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "snapshot_with has 15 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/valid.gleam",
+  "line": 1,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "pick has 8 lines, the most is 5"
+ },
+ {
+  "path": "test/fixtures/valid.gleam",
+  "line": 4,
+  "severity": "error",
+  "rule": "Lint.NoNestedCase",
+  "message": "case nested inside case, factor it into a helper"
+ },
+ {
+  "path": "test/matchers/corpus_verdict.gleam",
+  "line": 23,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "corpus_verdict has 8 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/department_setting.gleam",
+  "line": 23,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "department_setting has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/department_setting.gleam",
+  "line": 23,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "department_setting has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/department_setting.gleam",
+  "line": 33,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "setting_of has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/department_setting.gleam",
+  "line": 33,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "setting_of has 17 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/exit_code.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "exit_code has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/lint_with.gleam",
+  "line": 20,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "lint_with has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/lint_with.gleam",
+  "line": 20,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "lint_with has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/offense_messages.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_messages has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/offense_rules.gleam",
+  "line": 18,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_rules has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/offense_spans.gleam",
+  "line": 19,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "offense_spans has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/output.gleam",
+  "line": 19,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "output has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/parse_config.gleam",
+  "line": 22,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse_config has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/parse_config.gleam",
+  "line": 31,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "parse has 16 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/rule_setting.gleam",
+  "line": 23,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "rule_setting has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/rule_setting.gleam",
+  "line": 23,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "rule_setting has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/rule_setting.gleam",
+  "line": 33,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "setting_of has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/rule_setting.gleam",
+  "line": 33,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "setting_of has 18 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/run_cli.gleam",
+  "line": 19,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "run_cli has 6 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/setting_exclude.gleam",
+  "line": 21,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "setting_exclude has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/setting_exclude.gleam",
+  "line": 21,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "setting_exclude has 9 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/severity_for.gleam",
+  "line": 21,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "severity_for has 3 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/severity_for.gleam",
+  "line": 21,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "severity_for has 10 lines, the most is 5"
+ },
+ {
+  "path": "test/matchers/with_suppressions.gleam",
+  "line": 22,
+  "severity": "warn",
+  "rule": "Functions.FewParameters",
+  "message": "with_suppressions has 2 parameters without a label, the most is 1: label them, or take a record"
+ },
+ {
+  "path": "test/matchers/with_suppressions.gleam",
+  "line": 22,
+  "severity": "error",
+  "rule": "Team.ShortFunction",
+  "message": "with_suppressions has 15 lines, the most is 5"
+ },
+ {
+  "path": "untouched.txt",
+  "line": 2,
+  "severity": "error",
+  "rule": "Sample.Untouched",
+  "message": "This problem is in a file that the pull request does not change"
+ }
+]
